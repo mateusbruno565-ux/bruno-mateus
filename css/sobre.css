@@ -1,0 +1,164 @@
+/* ======== ESTILO GLOBAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: #333;
+  font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0 20px;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+/* ======== TÍTULOS ======== */
+h1 {
+  background: url("../img/sobre-background.jpg") no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  border-bottom: 2px solid #333;
+  margin-top: 40px;
+  padding-bottom: 5px;
+  font-size: 1.4rem;
+}
+
+/* ======== TEXTO ======== */
+p {
+  padding: 0 20px;
+  text-indent: 15px;
+  margin-bottom: 20px;
+}
+
+p:first-letter {
+  font-weight: bold;
+}
+
+p:first-line {
+  font-variant: small-caps;
+}
+
+h1 + p {
+  text-indent: 0;
+}
+
+/* ======== FIGURAS ======== */
+figure {
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+  margin: 30px auto;
+  max-width: 90%;
+}
+
+figure img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+figcaption {
+  font-style: italic;
+  margin-top: 10px;
+  color: #555;
+}
+
+/* ======== CENTRO DE DISTRIBUIÇÃO ======== */
+#centro-distribuicao {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* ======== IMAGEM DA FAMÍLIA ======== */
+#familia-pelho {
+  float: right;
+  margin: 0 0 10px 10px;
+  border-radius: 8px;
+  max-width: 300px;
+  height: auto;
+}
+
+/* ======== RODAPÉ ======== */
+#rodape {
+  color: #777;
+  margin: 40px 0 20px;
+  padding: 30px 0;
+  text-align: center;
+  border-top: 1px solid #ccc;
+}
+
+#rodape img {
+  margin-right: 30px;
+  vertical-align: middle;
+  width: 94px;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+#rodape img:hover {
+  filter: grayscale(0%);
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+  body {
+    padding: 0 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  #familia-pelho {
+    float: none;
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+  }
+
+  figure {
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  p {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.3rem;
+    padding: 15px;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+
+  #rodape img {
+    width: 70px;
+    margin-right: 10px;
+  }
+}

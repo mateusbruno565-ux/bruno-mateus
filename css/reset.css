@@ -1,0 +1,54 @@
+/* ===== RESET MODERNO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-size: 16px;
+  font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+  color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== MENU ===== */
+.menu-opcoes ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu-opcoes ul li {
+  display: inline-block;
+}
+
+.menu-opcoes a {
+  text-decoration: none;
+  color: #003366;
+  transition: color 0.3s ease;
+}
+
+.menu-opcoes a:hover {
+  color: #007dc6;
+}
+
+/* ===== SACOLA ===== */
+.sacola {
+  display: flex;
+  align-items: center;
+  padding-top: 8px;
+}
+
+/* ===== TABELAS ===== */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}

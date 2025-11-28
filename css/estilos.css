@@ -1,0 +1,163 @@
+/* ======== RESET BÁSICO ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======== ESTILO GERAL ======== */
+body {
+  font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+  color: #333;
+  background-color: #f7f8fa;
+  line-height: 1.5;
+}
+
+header {
+  position: relative;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px 40px;
+}
+
+/* ======== SACOLA (CARRINHO) ======== */
+.sacola {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  background: url(../img/sacola.png) no-repeat right center;
+  background-size: 24px 24px;
+  font-size: 14px;
+  padding-right: 35px;
+  color: #003366;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.sacola:hover {
+  transform: scale(1.05);
+}
+
+/* ======== MENU DE OPÇÕES ======== */
+.menu-opcoes {
+  position: absolute;
+  bottom: 10px;
+  right: 40px;
+}
+
+.menu-opcoes ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-size: 15px;
+}
+
+.menu-opcoes a {
+  color: #003366;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.menu-opcoes a:hover {
+  color: #007dc6;
+}
+
+.menu-opcoes a:active {
+  color: #867dc6;
+}
+
+/* ======== MENU DE DEPARTAMENTOS (DROPDOWN) ======== */
+.menu-departamentos ul {
+  list-style: none;
+}
+
+.menu-departamentos li {
+  position: relative;
+}
+
+.menu-departamentos > ul > li {
+  background: #003366;
+  color: #fff;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #002244;
+  transition: background 0.3s ease;
+}
+
+.menu-departamentos > ul > li:hover {
+  background: #004b99;
+}
+
+/* Submenu */
+.menu-departamentos li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #f8f8f8;
+  min-width: 180px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+.menu-departamentos li:hover ul {
+  display: block;
+}
+
+.menu-departamentos ul ul li {
+  padding: 10px 15px;
+  background-color: #dcdcdc;
+  border-bottom: 1px solid #ccc;
+  transition: background 0.3s ease;
+}
+
+.menu-departamentos ul ul li:hover {
+  background-color: #e8e8e8;
+}
+
+.menu-departamentos li li a {
+  color: #333;
+  text-decoration: none;
+}
+
+.menu-departamentos li li a:before {
+  content: '- ';
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+  header {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .sacola {
+    position: static;
+    display: inline-block;
+    background-position: center;
+    padding-right: 0;
+    background-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .menu-opcoes {
+    position: static;
+    margin-top: 15px;
+  }
+
+  .menu-opcoes ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu-departamentos > ul > li {
+    text-align: center;
+  }
+
+  .menu-departamentos li ul {
+    position: static;
+    box-shadow: none;
+    border-radius: 0;
+  }
+}
